@@ -24,7 +24,7 @@ class LoginPage(tk.Frame):
         left = tk.Frame(wrapper, bg=theme.SIDEBAR_BG)
         left.pack(side='left', fill='both', expand=True)
         tk.Label(left, text='Crop Health Analyzer', bg=theme.SIDEBAR_BG, fg='white', font=(theme.FONT_FAMILY, 30, 'bold')).pack(anchor='w', pady=(120, 8))
-        tk.Label(left, text='Image-Based Farming Solution\nMicro Project • Professional Demo Ready', justify='left', bg=theme.SIDEBAR_BG, fg='#d6f3e2', font=(theme.FONT_FAMILY, 14)).pack(anchor='w')
+        tk.Label(left, text='Image-Based Farming Solution', justify='left', bg=theme.SIDEBAR_BG, fg='#d6f3e2', font=(theme.FONT_FAMILY, 14)).pack(anchor='w')
         tk.Label(left, text='Core Highlights\n• Tkinter multi-page UI\n• MySQL database\n• Full CRUD operations\n• OpenCV image processing\n• Smart crop advice engine', justify='left', bg=theme.SIDEBAR_BG, fg='white', font=theme.BODY_FONT).pack(anchor='w', pady=(30, 0))
 
         card = tk.Frame(wrapper, bg=theme.CARD_BG, highlightbackground=theme.BORDER, highlightthickness=1, padx=36, pady=32)

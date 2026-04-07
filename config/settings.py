@@ -13,7 +13,7 @@ EXPORT_DIR.mkdir(exist_ok=True)
 DB_CONFIG = {
     'host': os.getenv('CHA_DB_HOST', 'localhost'),
     'user': os.getenv('CHA_DB_USER', 'root'),
-    'password': os.getenv('CHA_DB_PASSWORD', 'password'),#change the password
+    'password': os.getenv('CHA_DB_PASSWORD', 'Alan@mysq1'),#change the password
     'database': os.getenv('CHA_DB_NAME', 'crop_health_db'),
 }
 

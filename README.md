@@ -1,31 +1,46 @@
 # Crop Health Analyzer – Image-Based Farming Solution
 
-A professional Tkinter + MySQL micro project for image-based crop health analysis.
+Crop Health Analyzer is a desktop-based Python application developed as a micro project in the agriculture domain. It helps users analyze crop images using image processing techniques and stores the analysis results in a MySQL database.
 
-## Highlights
-- Modern multi-page Tkinter UI with sidebar navigation
+The application is built using **Python, Tkinter, MySQL, Pillow, and OpenCV** and is designed to satisfy academic rubric requirements while also following a cleaner industry-style architecture.
+
+## Features
+
+- Multi-page Tkinter desktop application
+- Secure login screen
+- Dashboard with analytics
+- Crop image upload and processing
+- Health score calculation
+- Disease / stress classification
+- Smart crop advice generation
 - MySQL database integration
-- Full CRUD for crops, farmers, and analysis history
-- Image processing using OpenCV + Pillow
-- Health score, health classification, and smart agronomy advice
-- Dashboard analytics with charts and recent uploads
-- CSV and PDF export of analysis history
-- Validation, status messages, and error handling
+- Full CRUD for crop and farmer records
+- Analysis history with saved results
+- CSV / PDF export support
+- Form validations and error handling
 
-## Default Login
-- Username: `admin`
-- Password: `admin123`
+## Tech Stack
 
-> Password is stored as a SHA-256 hash in the schema for a better academic demo.
+- Python 3.10
+- Tkinter
+- MySQL
+- OpenCV
+- Pillow
 
-## Setup
-1. Create a MySQL database using `schema.sql`
-2. Update connection values in `config/settings.py` or set environment variables
-3. Install packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Run:
-   ```bash
-   python main.py
-   ```
+## Project Structure
+
+```text
+crop_health_analyzer_pro/
+│
+├── main.py
+├── requirements.txt
+├── README.md
+├── schema.sql
+│
+├── config/
+├── core/
+├── database/
+├── services/
+├── gui/
+├── exports/
+└── assets/
